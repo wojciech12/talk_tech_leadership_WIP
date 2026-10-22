@@ -2,12 +2,18 @@
 
 A key to make new team members become productive, effective, and successful in their new teams.
 
-## Elements
+## Key ingredients 
 
 1. Onboarding buddy
-2. (dedicated) Onboarding tasks at least 2
+2. (dedicated) Onboarding tasks at least 2 
 3. 7-30-60 plan
 4. Topics that manager must discuss on their 1on1s
+5. Topics, we want onboarding buddy to show to the new joiner, e.g., AI best-practices, working agreement, ...
+
+Tasks, imporant!:
+
+- The first 2 tasks should be doable in 1-2 days
+- We should have gradually more and more complex tasks
 
 ## 1. Onboarding buddy
 
