@@ -22,6 +22,7 @@ Rules for the whole period:
 - Trust is the most valuable currency. Keep your word, or say as soon as possible that you will not do something. Small promises kept in the first weeks count the most.
 - Do not change things in the first month, unless something is on fire. Write down what surprises you; after 3 months you will not see it anymore.
 - Agree with your manager in the first week what success after 3 months looks like, and review it with them every month.
+- Make weekly notes of what was achieved. They show you the progress when you feel slow, and they are the input for the reviews with your manager.
 
 ## Lead Business
 
