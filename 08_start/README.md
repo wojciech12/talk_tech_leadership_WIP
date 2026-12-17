@@ -126,6 +126,7 @@ Month 3 - own and deliver:
 Month 1 - listen and learn:
 
 - Agree with your manager on the expectations for 3 months and on how you two work together. Use your 1on1 with your manager.
+- Meet people in similar positions, e.g., the other leads. Ask what the company expects from the role and what is not written down anywhere.
 - Keep a journal: observations, surprises, questions, names.
 - Accept that you will feel slow and less competent than in the previous job. It is normal and it passes.
 - Shut up more than speak up ([Speak up vs Shut Up](https://www.edbatista.com/2021/05/on-speaking-up-and-shutting-up.html)). You do not have the context yet.
