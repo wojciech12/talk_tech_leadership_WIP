@@ -135,6 +135,7 @@ Month 1 - listen and learn:
 Month 2 - align and first wins:
 
 - Ask for feedback: your manager, your PM, and your team.
+- Check the quality of your communication with your manager: do they get what they need from you, in the right form and frequency, and are they ever surprised? Ask the same about what you get from them.
 - Check your calendar against your priorities. Drop or delegate what does not fit.
 - Pick your battles. You cannot fix everything you wrote down in month 1.
 - Find peers: other leads in the company to compare notes with.
